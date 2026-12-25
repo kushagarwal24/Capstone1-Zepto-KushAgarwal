@@ -27,7 +27,7 @@ All scripts and SQL queries were executed and tested by me. I independently chec
 
 ### A2 – Weekly Demand SQL
 - Implemented and executed the weekly demand SQL query.
-- Verified the join conditions and seven-week average calculations.
+- Ran the weekly demand SQL on my computer. It joins daily sales to the calendar by date and calculates weekly units as 7 × the average of the recorded daily units (blank days are skipped).
 - Checked that SKU031 to SKU033 had four weeks each.
 - Validated the 4,332 output rows and compared the results with pandas.
 - Used Claude for SQL logic guidance and review.
